@@ -36,6 +36,6 @@ Welcome to my project repository! I am a 3rd-year undergraduate student in **Cre
 ---
 
 ## Contact
-* **Name:** Sasithorn Thongsanga (ศศิธรณ์ ทองสง่า)[cite: 4]
-* **Email:** sasithontongsanga76@gmail.com[cite: 81]
-* **Phone:** 080-235-5314[cite: 81]
+* **Name:** Sasithorn Thongsanga (ศศิธรณ์ ทองสง่า)
+* **Email:** sasithontongsanga76@gmail.com
+* **Phone:** 080-235-5314

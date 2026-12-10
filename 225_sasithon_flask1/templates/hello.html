@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="text-align: center; padding: 40px 0;">
+    <div style="margin-bottom: 40px;">
+        <h1 style="border-bottom: none; font-size: 3.5em; margin-bottom: 10px;">Hello, I'm Sasithon Tongsanga! ✨</h1>
+        <p style="font-size: 1.4em; color: #ff8fa3; font-weight: bold;">Creative media and web development by FullStack.</p>
+    </div>
+
+    <div style="position: relative; display: inline-block; margin-bottom: 40px;">
+        <div style="position: absolute; top: 10px; left: 10px; width: 260px; height: 260px; background: #ffccd5; border-radius: 50%; z-index: 1;"></div>
+        <img src="{{ url_for('static', filename='images/ice1.jpg') }}" 
+             alt="Profile Photo" 
+             style="width: 260px; height: 260px; object-fit: cover; border-radius: 50%; position: relative; z-index: 2; border: 8px solid white;">
+    </div>
+
+    <div style="max-width: 700px; margin: 0 auto;">
+        <p>I am a student at <strong style="color: #ff748c;">Rajamangala University of Technology Thanyaburi</strong>, majoring in Creative Media and Fullstack Web Development</p>
+        <p>I am to create a visually appealing and user-friendly webpage using a pink color scheme.(Sweet Pink Theme) To reflect a friendly and creative approach.</p>
+        
+        <div style="margin-top: 35px; display: flex; gap: 20px; justify-content: center; align-items: center;">
+            <a href="/contact" class="button" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 10px 20px rgba(255, 143, 163, 0.2);">
+                Working together✉️
+            </a>
+            <a href="/about" style="color: #ff8fa3; text-decoration: none; font-weight: bold; font-size: 1.1em;">
+                Read more about me.→
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

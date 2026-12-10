@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="text-align: center; padding: 60px 0;">
+    <h1 style="border-bottom: none; font-size: 3.5em; margin-bottom: 5px; color: #ff748c;">About Me 🌸</h1>
+    <p style="color: #ff8fa3; font-style: italic; font-size: 1.2em; margin-bottom: 50px;">"Small steps every day lead to big results."</p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 50px; align-items: stretch; justify-content: center; background: white; padding: 60px; border-radius: 50px; box-shadow: 0 20px 50px rgba(255, 183, 197, 0.2); max-width: 1100px; margin: 0 auto; text-align: left;">
+        
+        <div style="flex: 1; min-width: 300px; position: relative;">
+            <img src="{{ url_for('static', filename='images/ice2.jpg') }}" 
+                 alt="My Photo" 
+                 style="width: 100%; border-radius: 35px; position: relative; z-index: 1; transition: transform 0.4s ease;"
+                 onmouseover="this.style.transform='scale(1.02)'"
+                 onmouseout="this.style.transform='scale(1)'">
+        </div>
+        
+        <div style="flex: 1.5; min-width: 320px; display: flex; flex-direction: column; justify-content: center;">
+            <h2 style="margin-top: 0; color: #ff748c; border: none; font-size: 2.2em; margin-bottom: 15px;">Who am I? ✨</h2>
+            <h3 style="color: #5a4a4a; font-size: 1.5em; margin-bottom: 20px;">Sasithon Tongsanga (Ice)</h3>
+            
+            <p style="line-height: 1.8; color: #7a6a6a; font-size: 1.1em;">
+                My nickname is Ice. I'm 20 this year and will be 21 in 7 months. I'm a second-year student at Rajamangala University of Technology Thanyaburi, majoring in Creative Media and Fullstack Web Development. I'm interested in creative fields and website development. My website skills include HTML, CSS, PHP, Python, and JavaScript, though I'm not an expert. For creative work, I can take photos and videos, and I can do some basic video editing and animation in Adobe.
+                My goal is to create web experiences that are not only functional but also tell a story through aesthetics.
+            </p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 25px 0;">
+                <div style="background: #fffafa; padding: 15px; border-radius: 20px; border-left: 5px solid #ffccd5;">
+                    <strong style="color: #ff748c;">🎂 Birthday:</strong><br>27 August 2005
+                </div>
+                <div style="background: #fffafa; padding: 15px; border-radius: 20px; border-left: 5px solid #ffccd5;">
+                    <strong style="color: #ff748c;">🎓 Education:</strong><br>Rajamangala University of Technology Thanyaburi
+                </div>
+            </div>
+
+            <h3 style="color: #ff8fa3; margin: 20px 0 15px; font-size: 1.3em;">My Creative Tools 🛠️</h3>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                {% set skills = ['HTML/CSS', 'Python', 'Flask', 'Photography', 'Video Editing'] %}
+                {% for skill in skills %}
+                <span style="background: #ffb7c5; color: white; padding: 8px 20px; border-radius: 25px; font-size: 0.9em; font-weight: bold; cursor: default; transition: 0.3s;"
+                      onmouseover="this.style.backgroundColor='#ff748c'"
+                      onmouseout="this.style.backgroundColor='#ffb7c5'">
+                    {{ skill }}
+                </span>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <div style="margin-top: 50px;">
+        <a href="/" style="color: #ff8fa3; text-decoration: none; font-weight: bold; font-size: 1.1em; transition: 0.3s;"
+           onmouseover="this.style.color='#ff4d6d'"
+           onmouseout="this.style.color='#ff8fa3'">
+           ← Back to Home
+        </a>
+    </div>
+</div>
+{% endblock %}

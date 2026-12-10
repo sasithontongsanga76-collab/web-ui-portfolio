@@ -1,0 +1,191 @@
+/* style.css - Sweet Pink Theme for Flask project */
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #5a4a4a; /* สีเทาอมน้ำตาลนุ่มๆ */
+    background-color: #fff0f3; /* พื้นหลังสีชมพูอ่อนมาก */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Navigation */
+nav {
+    background-color: #ffb7c5; /* สีชมพูซากุระ */
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 20px; /* เพิ่มความโค้งมนให้ดูน่ารัก */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+    border-radius: 15px;
+    display: inline-block;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #ff8fa3; /* ชมพูเข้มขึ้นเมื่อ hover */
+}
+
+/* Headings */
+h1 {
+    color: #ff748c;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    border-bottom: 3px dashed #ffb7c5; /* เปลี่ยนเป็นเส้นประดูขี้เล่น */
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: #ff8fa3;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+h3 {
+    color: #ffb7c5;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.4em;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px; /* มุมโค้งมนเยอะๆ */
+    margin: 20px 0;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px rgba(255, 183, 197, 0.4);
+}
+
+/* Forms */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(255, 183, 197, 0.2);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #ff8fa3;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #ffe5ec;
+    border-radius: 12px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ffb7c5;
+    box-shadow: 0 0 8px rgba(255, 183, 197, 0.5);
+}
+
+button,
+input[type="submit"] {
+    background-color: #ff8fa3;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px; /* ปุ่มมนๆ เหมือนเยลลี่ */
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #ff748c;
+    transform: scale(1.05); /* ขยายใหญ่ขึ้นนิดหน่อยเวลาชี้ */
+}
+
+/* Links */
+a {
+    color: #ff748c;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #ff4d6d;
+}
+
+/* Container for content */
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(255, 183, 197, 0.15);
+    margin-bottom: 20px;
+}
+
+/* Flash messages */
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.alert-success {
+    background-color: #e2f9e1;
+    color: #44ad48;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-danger {
+    background-color: #fff0f0;
+    color: #ff4d6d;
+    border: 1px solid #ffccd5;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #ffb7c5;
+    font-size: 0.9em;
+}

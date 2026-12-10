@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="POST" action="/create-post">
+    <label for="name">Title:</label>
+    <input type="text" id="title" name="title" required>
+ 
+    <label for="email">Message:</label>
+    <textarea name="content" id="content"></textarea>
+ 
+    <button type="submit">Submit</button>
+</form>
+ 
+<div class="blog">
+ 
+    <h2>Your posts</h2>
+ 
+    {% for post in posts %}
+    <h3>{{post.title}}</h3>
+    <p>{{post.content}}</p>
+    <form method="POST" action="/delete-post/{{ post.id }}" style="display: inline;">
+        <button type="submit" class="delete-btn">Delete</button>
+    </form>
+    {% endfor %}
+</div>
+{% endblock %}

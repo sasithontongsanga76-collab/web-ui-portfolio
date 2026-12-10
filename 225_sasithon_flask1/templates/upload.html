@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="text-align: center; max-width: 500px; margin: 0 auto;">
+    <h2>Upload Image 📸</h2>
+    <form method="POST" action="/upload" enctype="multipart/form-data">
+        <div style="margin-bottom: 20px;">
+            <input type="file" name="file" accept="image/*" style="border: none; background: none;">
+        </div>
+        <button type="submit">Upload ✨</button>
+    </form>
+</div>
+{% endblock %}
